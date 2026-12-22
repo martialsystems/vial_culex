@@ -1,6 +1,6 @@
 # Agent notes: vial_culex
 
-MIT. Closed-form NumPy generation engine. Not a fork of vial_sanguis, vial_sanguis2, or vial_morsus.
+MITNC-1.0. Closed-form NumPy generation engine. Not a fork of vial_sanguis, vial_sanguis2, or vial_morsus.
 
 Question: Can diploid sponging flies switch from fruit to stealing vertebrate blood already in an engorged mosquito, then find the next mosquito, without evolving a mammal-biting pierce kit?
 
